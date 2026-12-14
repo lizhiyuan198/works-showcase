@@ -1,0 +1,7 @@
+*.html -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.sog -text
+*.md text
